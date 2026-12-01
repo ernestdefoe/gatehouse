@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Access;
+namespace ErnestDefoe\Gatehouse\Access;
 
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Deciders;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Deciders;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 

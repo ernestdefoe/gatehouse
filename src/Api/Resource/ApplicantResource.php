@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Api\Resource;
+namespace ErnestDefoe\Gatehouse\Api\Resource;
 
 use Carbon\Carbon;
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Deciders;
-use Ernestdefoe\Gatehouse\Event\Approved;
-use Ernestdefoe\Gatehouse\Mailer;
-use Ernestdefoe\Gatehouse\Notification\ApplicantBlueprint;
-use Ernestdefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Deciders;
+use ErnestDefoe\Gatehouse\Event\Approved;
+use ErnestDefoe\Gatehouse\Mailer;
+use ErnestDefoe\Gatehouse\Notification\ApplicantBlueprint;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

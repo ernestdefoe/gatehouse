@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Carbon\Carbon;
 use Flarum\Database\AbstractModel;

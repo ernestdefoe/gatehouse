@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\User\User;

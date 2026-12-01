@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Access;
+namespace ErnestDefoe\Gatehouse\Access;
 
-use Ernestdefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\Group\Group;
 use Flarum\User\User;
 

@@ -4,19 +4,19 @@
  * Gatehouse — approve new members before they get in.
  */
 
-use Ernestdefoe\Gatehouse\Access\ApplicantPolicy;
-use Ernestdefoe\Gatehouse\Access\LockOutApplicants;
-use Ernestdefoe\Gatehouse\Access\ScopeApplicantVisibility;
-use Ernestdefoe\Gatehouse\Api\ForumResourceFields;
-use Ernestdefoe\Gatehouse\Api\Resource\ApplicantResource;
-use Ernestdefoe\Gatehouse\Api\UserResourceFields;
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\BlockSignIn;
-use Ernestdefoe\Gatehouse\Listener\RemoveFromQueue;
-use Ernestdefoe\Gatehouse\Listener\HoldNewMember;
-use Ernestdefoe\Gatehouse\Listener\HoldOnEmailChange;
-use Ernestdefoe\Gatehouse\Listener\RefuseSignUp;
-use Ernestdefoe\Gatehouse\Notification\ApplicantBlueprint;
+use ErnestDefoe\Gatehouse\Access\ApplicantPolicy;
+use ErnestDefoe\Gatehouse\Access\LockOutApplicants;
+use ErnestDefoe\Gatehouse\Access\ScopeApplicantVisibility;
+use ErnestDefoe\Gatehouse\Api\ForumResourceFields;
+use ErnestDefoe\Gatehouse\Api\Resource\ApplicantResource;
+use ErnestDefoe\Gatehouse\Api\UserResourceFields;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\BlockSignIn;
+use ErnestDefoe\Gatehouse\Listener\RemoveFromQueue;
+use ErnestDefoe\Gatehouse\Listener\HoldNewMember;
+use ErnestDefoe\Gatehouse\Listener\HoldOnEmailChange;
+use ErnestDefoe\Gatehouse\Listener\RefuseSignUp;
+use ErnestDefoe\Gatehouse\Notification\ApplicantBlueprint;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Extend;
@@ -51,7 +51,7 @@ return [
 
     // Hold the activation link back from applicants until they are approved.
     (new Extend\ServiceProvider())
-        ->register(\Ernestdefoe\Gatehouse\Provider::class),
+        ->register(\ErnestDefoe\Gatehouse\Provider::class),
 
     (new Extend\Event())
         ->listen(Registered::class, HoldNewMember::class)

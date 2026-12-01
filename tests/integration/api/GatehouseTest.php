@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Tests\integration\api;
+namespace ErnestDefoe\Gatehouse\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Gatehouse\Api\Resource\ApplicantResource;
+use ErnestDefoe\Gatehouse\Api\Resource\ApplicantResource;
 use Flarum\Extend;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

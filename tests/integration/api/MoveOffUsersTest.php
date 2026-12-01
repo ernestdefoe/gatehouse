@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Tests\integration\api;
+namespace ErnestDefoe\Gatehouse\Tests\integration\api;
 
 use Flarum\Extension\ExtensionManager;
 use Flarum\Testing\integration\TestCase;

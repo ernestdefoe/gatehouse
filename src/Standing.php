@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Flarum\User\User;
 use Illuminate\Contracts\Cache\Repository;

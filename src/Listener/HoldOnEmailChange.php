@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Listener;
+namespace ErnestDefoe\Gatehouse\Listener;
 
-use Ernestdefoe\Gatehouse\Standing;
-use Ernestdefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Rules;
 use Flarum\User\Event\EmailChangeRequested;
 
 /**

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Access;
+namespace ErnestDefoe\Gatehouse\Access;
 
-use Ernestdefoe\Gatehouse\Deciders;
+use ErnestDefoe\Gatehouse\Deciders;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Event;
+namespace ErnestDefoe\Gatehouse\Event;
 
 use Flarum\User\User;
 

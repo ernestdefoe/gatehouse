@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Listener;
+namespace ErnestDefoe\Gatehouse\Listener;
 
 use Carbon\Carbon;
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Deciders;
-use Ernestdefoe\Gatehouse\Mailer;
-use Ernestdefoe\Gatehouse\Notification\ApplicantBlueprint;
-use Ernestdefoe\Gatehouse\Rules;
-use Ernestdefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Deciders;
+use ErnestDefoe\Gatehouse\Mailer;
+use ErnestDefoe\Gatehouse\Notification\ApplicantBlueprint;
+use ErnestDefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\Notification\NotificationSyncer;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\User\Event\Registered;

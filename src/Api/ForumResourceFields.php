@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Api;
+namespace ErnestDefoe\Gatehouse\Api;
 
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Deciders;
-use Ernestdefoe\Gatehouse\PendingCount;
-use Ernestdefoe\Gatehouse\Rules;
-use Ernestdefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Deciders;
+use ErnestDefoe\Gatehouse\PendingCount;
+use ErnestDefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\Api\Context;
 use Flarum\Api\Schema;
 

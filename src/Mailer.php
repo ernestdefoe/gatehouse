@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Flarum\Http\UrlGenerator;
 use Flarum\Locale\TranslatorInterface;

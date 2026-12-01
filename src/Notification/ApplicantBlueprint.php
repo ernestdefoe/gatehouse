@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Notification;
+namespace ErnestDefoe\Gatehouse\Notification;
 
 use Flarum\Database\AbstractModel;
 use Flarum\Locale\TranslatorInterface;

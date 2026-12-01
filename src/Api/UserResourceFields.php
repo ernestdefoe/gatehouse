@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Api;
+namespace ErnestDefoe\Gatehouse\Api;
 
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Rules;
 use Flarum\Api\Context;
 use Flarum\Api\Schema;
 use Flarum\User\User;

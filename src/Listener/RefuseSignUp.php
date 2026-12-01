@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Listener;
+namespace ErnestDefoe\Gatehouse\Listener;
 
-use Ernestdefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Rules;
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\User\Event\Saving;

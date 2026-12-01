@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Flarum\Group\Group;
 use Flarum\User\User;

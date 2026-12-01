@@ -32,12 +32,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Gatehouse\\": "src/"
-        }
+            "ErnestDefoe\\Gatehouse\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Gatehouse\\Tests\\": "tests/"
+            "ErnestDefoe\\Gatehouse\\Tests\\": "tests/"
         }
     },
     "extra": {

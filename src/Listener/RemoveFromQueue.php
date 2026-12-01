@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse\Listener;
+namespace ErnestDefoe\Gatehouse\Listener;
 
-use Ernestdefoe\Gatehouse\Applicant;
-use Ernestdefoe\Gatehouse\Standing;
+use ErnestDefoe\Gatehouse\Applicant;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\User\Event\Deleted;
 
 /**

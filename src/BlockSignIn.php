@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Gatehouse;
+namespace ErnestDefoe\Gatehouse;
 
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;
