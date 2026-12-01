@@ -86,4 +86,8 @@ return [
 
     (new Extend\ApiResource(UserResource::class))
         ->fields(UserResourceFields::class),
+
+    // Listeners written for the old Ernestdefoe\Gatehouse\ spelling (before 1.5.1) still hear each event once.
+    (new \Flarum\Extend\Event())
+        ->listen(\ErnestDefoe\Gatehouse\Event\Approved::class, \ErnestDefoe\Gatehouse\Listener\OldEventNames::class),
 ];
