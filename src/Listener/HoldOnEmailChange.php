@@ -2,8 +2,8 @@
 
 namespace ErnestDefoe\Gatehouse\Listener;
 
-use ErnestDefoe\Gatehouse\Standing;
 use ErnestDefoe\Gatehouse\Rules;
+use ErnestDefoe\Gatehouse\Standing;
 use Flarum\User\Event\EmailChangeRequested;
 
 /**
