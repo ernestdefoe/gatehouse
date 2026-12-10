@@ -54,7 +54,8 @@
     },
     "require-dev": {
         "flarum/phpstan": "^2.0",
-        "flarum/testing": "^2.0"
+        "flarum/testing": "^2.0",
+        "fof/anti-spam": "^2.0.4"
     },
     "scripts": {
         "test": [

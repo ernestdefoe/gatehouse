@@ -23,15 +23,18 @@ class Standing
 
     public function of(User $user): ?string
     {
-        if ($user->isGuest()) {
+        // A guest, and an account still being created (it has no id yet: fof/anti-spam asks
+        // can() about a member while they sign up), were never held.
+        if ($user->isGuest() || $user->id === null) {
             return null;
         }
 
         // An empty string for "never held": the cache treats a stored null as a miss.
+        $userId = (int) $user->id;
         $status = $this->cache->remember(
-            $this->key($user->id),
+            $this->key($userId),
             self::TTL,
-            fn () => (string) Applicant::query()->whereKey($user->id)->value('status')
+            fn () => (string) Applicant::query()->whereKey($userId)->value('status')
         );
 
         return $status === '' ? null : $status;
